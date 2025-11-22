@@ -13,16 +13,16 @@
   "license": "Apache-2.0",
   "require": {
     "php": ">=7.1",
-    "swoft/config": "~2.0.0",
-    "swoft/annotation": "~2.0.0",
-    "swoft/bean": "~2.0.0",
-    "swoft/event": "~2.0.0",
-    "swoft/console": "~2.0.0",
-    "swoft/error": "~2.0.0",
-    "swoft/log": "~2.0.0",
-    "swoft/aop": "~2.0.0",
-    "swoft/server": "~2.0.0",
-    "swoft/stdlib": "~2.0.0"
+    "seagm-swoft/config": "~2.0.0",
+    "seagm-swoft/annotation": "~2.0.0",
+    "seagm-swoft/bean": "~2.0.0",
+    "seagm-swoft/event": "~2.0.0",
+    "seagm-swoft/console": "~2.0.0",
+    "seagm-swoft/error": "~2.0.0",
+    "seagm-swoft/log": "~2.0.0",
+    "seagm-swoft/aop": "~2.0.0",
+    "seagm-swoft/server": "~2.0.0",
+    "seagm-swoft/stdlib": "~2.0.0"
   },
   "autoload": {
     "classmap": [
