@@ -21,7 +21,7 @@
     "seagm-swoft/error": "~2.0.0",
     "seagm-swoft/log": "~2.0.0",
     "seagm-swoft/aop": "~2.0.0",
-    "seagm-swoft/server": "~2.0.0",
+    "seagm-swoft/server": "~2.1.0",
     "seagm-swoft/stdlib": "~2.0.0"
   },
   "autoload": {
