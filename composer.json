@@ -1,7 +1,7 @@
 {
   "name": "seagm-swoft/framework",
   "type": "library",
-  "version": "v2.0.11",
+  "version": "v2.1.0",
   "keywords": [
     "php",
     "swoole",
@@ -12,8 +12,8 @@
   "homepage": "https://github.com/swoft-cloud/swoft-framework",
   "license": "Apache-2.0",
   "require": {
-    "php": ">=7.1",
-    "seagm-swoft/config": "~2.0.0",
+    "php": ">=8.2",
+    "seagm-swoft/config": "~2.1.0",
     "seagm-swoft/annotation": "~2.0.0",
     "seagm-swoft/bean": "~2.0.0",
     "seagm-swoft/event": "~2.0.0",
